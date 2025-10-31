@@ -28,10 +28,10 @@ const Page = () => {
             style={styles.title}
             entering={FadeInRight.delay(300).duration(500)}
           >
-            Stay Updated!
+            Hungry?
           </Animated.Text>
           <Animated.Text style={styles.description} entering={FadeInRight.delay(700).duration(500)}>
-            Get breaking news and personalized updates directly to your feed.
+            Let us help you decide where to eat today!
           </Animated.Text>
 
           <Animated.View entering={FadeInDown.delay(1200).duration(500)}>
